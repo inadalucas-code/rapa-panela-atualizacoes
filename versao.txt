@@ -1,6 +1,6 @@
-codigo=16
-versao=1.6
-arquivo=rapa-panela-1.6.apk
-tamanho=28118681
-sha256=0d9a2b5c6e5a632df88e9a065b043ae5150f39d1b8d9824eb063e073cf9b4e7a
-novidades=Medidas em colheres e xícaras nas receitas, e alergia a castanhas, soja e gergelim no Perfil.
+codigo=17
+versao=1.7
+arquivo=rapa-panela-1.7.apk
+tamanho=29900997
+sha256=12aeef1967860954a5fd2d1b3b0bca41a5dfe313dc7ad4cf7249a3367c963d25
+novidades=Filtros nas receitas, foto nas suas receitas, semanas guardadas, alergias sem conta, lembrete na véspera e 8 receitas brasileiras.
