@@ -1,6 +1,6 @@
-codigo=13
-versao=1.3
-arquivo=rapa-panela-1.3.apk
-tamanho=28114577
-sha256=24b5064a66470c7528b7368ae187cc56e6233daccf6eec4172de18e1bedfb98c
-novidades=Aviso de atualização dentro do app.
+codigo=14
+versao=1.4
+arquivo=rapa-panela-1.4.apk
+tamanho=28114585
+sha256=3108c23de0d8d85f5fd7cd9bc20c89326e763983ffe31df5f209e1cd9973a989
+novidades=Na primeira vez, o cardápio e a lista de compras começam vazios.
