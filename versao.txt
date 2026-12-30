@@ -1,6 +1,6 @@
-codigo=15
-versao=1.5
-arquivo=rapa-panela-1.5.apk
-tamanho=28114585
-sha256=6b5628254b76b336f4c34a7f32a598ab2d23bc539eb70157c7ade9cf5f31174b
-novidades=O cronômetro foi corrigido para tocar com a tela desligada.
+codigo=16
+versao=1.6
+arquivo=rapa-panela-1.6.apk
+tamanho=28118681
+sha256=0d9a2b5c6e5a632df88e9a065b043ae5150f39d1b8d9824eb063e073cf9b4e7a
+novidades=Medidas em colheres e xícaras nas receitas, e alergia a castanhas, soja e gergelim no Perfil.
