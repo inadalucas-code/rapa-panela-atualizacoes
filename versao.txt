@@ -1,6 +1,6 @@
-codigo=17
-versao=1.7
-arquivo=rapa-panela-1.7.apk
-tamanho=29900997
-sha256=12aeef1967860954a5fd2d1b3b0bca41a5dfe313dc7ad4cf7249a3367c963d25
-novidades=Filtros nas receitas, foto nas suas receitas, semanas guardadas, alergias sem conta, lembrete na véspera e 8 receitas brasileiras.
+codigo=18
+versao=1.8
+arquivo=rapa-panela-1.8.apk
+tamanho=29905171
+sha256=48c72ef011bab3fd689db4f53779f477fb5ede64d5c9ba1240b02e5f68acd33f
+novidades=Convite da família com link que abre o app; Tela de atualização com a cara do Rapa Panela
