@@ -1,6 +1,6 @@
-codigo=14
-versao=1.4
-arquivo=rapa-panela-1.4.apk
+codigo=15
+versao=1.5
+arquivo=rapa-panela-1.5.apk
 tamanho=28114585
-sha256=3108c23de0d8d85f5fd7cd9bc20c89326e763983ffe31df5f209e1cd9973a989
-novidades=Na primeira vez, o cardápio e a lista de compras começam vazios.
+sha256=6b5628254b76b336f4c34a7f32a598ab2d23bc539eb70157c7ade9cf5f31174b
+novidades=O cronômetro foi corrigido para tocar com a tela desligada.
