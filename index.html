@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rapa Panela</title>
+<meta name="description" content="Receitas com o que você já tem em casa e uma lista de compras para a família toda.">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#64242f">
+<meta property="og:title" content="Rapa Panela: a lista de compras da família"><meta property="og:description" content="Toque para entrar na lista ou baixar o app no Android.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://inadalucas-code.github.io/rapa-panela-atualizacoes/">
+<meta property="og:image" content="https://inadalucas-code.github.io/rapa-panela-atualizacoes/convite.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--vinho:#64242f;--ouro:#e0a94f;--fundo:#f4f0f0;--cartao:#fff;--texto:#33211f;--suave:#6b5552;--linha:#ddd1d1;--botao:#64242f;--no-botao:#fff}
+@media(prefers-color-scheme:dark){:root{--fundo:#1e1617;--cartao:#2b1e1f;--texto:#f1eceb;--suave:#c3b4b3;--linha:#4e3d3e;--botao:#e9b3b8;--no-botao:#2c1a1c}}
+*{box-sizing:border-box;margin:0}
+body{background:linear-gradient(var(--vinho) 300px,transparent 0) no-repeat var(--fundo);color:var(--texto);font:400 16px/1.5 system-ui,sans-serif;padding:0 16px 40px}
+header,main{max-width:440px;margin:0 auto}
+header{padding:28px 0 24px;text-align:center;color:#fff}header img{width:88px;height:88px;display:block;margin:0 auto 12px}
+h1{font:600 30px/1.15 Georgia,"Noto Serif",serif;text-wrap:balance}header p{margin-top:8px;color:#ecd9dc}
+.cartao{padding:20px;border-radius:24px;background:var(--cartao);border:1px solid var(--linha)}.cartao+.cartao{margin-top:16px}
+h2{font:600 21px/1.2 Georgia,"Noto Serif",serif}
+.cartao p{margin-top:6px;color:var(--suave)}
+.codigo{display:block;margin:14px 0 0;padding:12px;border-radius:16px;border:1px dashed var(--ouro);text-align:center;font:600 24px/1.2 ui-monospace,monospace;letter-spacing:.06em;color:var(--texto);user-select:all}
+a.botao{display:grid;place-items:center;min-height:52px;margin-top:16px;padding:8px 16px;border-radius:26px;font-weight:600;text-align:center;text-decoration:none;background:var(--botao);color:var(--no-botao)}
+a.claro{background:transparent;color:var(--texto);border:1px solid var(--linha)}
+a:focus-visible{outline:3px solid var(--ouro);outline-offset:2px}
+ol{margin:14px 0 0;padding-left:22px;display:grid;gap:8px}ol::marker,li::marker{font-weight:600}
+.aviso{border-left:4px solid var(--ouro);padding-left:12px}.miudo{font-size:14px}
+[hidden]{display:none!important}
+</style></head><body>
+<header><img src="icone.svg" alt=""><h1 id="titulo">Rapa Panela</h1><p id="sub">Receitas com o que você já tem em casa.</p></header>
+<main>
+<section class="cartao" id="entrar" hidden><h2 id="t-entrar">Já tem o app?</h2>
+<p id="abre">A lista abre com o código do convite preenchido.</p>
+<p class="aviso" id="sem" hidden>O app não abriu. Baixe a versão mais nova aqui embaixo e depois toque de novo neste botão.</p>
+<a class="botao" id="abrir">Abrir a lista da família</a>
+<p class="miudo" id="dica" style="margin-top:14px">Se preferir, digite o código em Lista, Da família:</p><strong class="codigo" id="codigo"></strong></section>
+<section class="cartao" id="baixar"><h2 id="t-baixar">Baixe o app</h2>
+<p id="tamanho">Versão de teste, grátis, para Android. Para maiores de 18 anos.</p>
+<a class="botao" id="apk" href="https://github.com/inadalucas-code/rapa-panela-atualizacoes">Baixar o Rapa Panela</a>
+<ol class="miudo"><li>Abra o arquivo baixado. Como o app ainda não está na Play Store, o Android pede para permitir a instalação pelo navegador.</li><li>Depois de instalar, desligue essa permissão nas configurações, se quiser.</li><li id="volta" hidden>Volte ao convite e toque de novo no link: o código já vai preenchido. Você vai criar uma conta para entrar na lista.</li></ol></section>
+<section class="cartao" id="outro" hidden><h2>Abra no celular Android</h2><p>Por enquanto, o app funciona só em celular Android. Abra este mesmo link nele.</p></section>
+</main>
+<script>
+// O código vem depois do # e não sai do celular. ".sem" é a volta de quem tocou em abrir e não tinha o app.
+const $=id=>document.getElementById(id),aqui=location.origin+location.pathname;
+function ver(){
+  const m=/^#([0-9A-F]{10})(\.sem)?$/.exec(location.hash);
+  $("entrar").hidden=$("volta").hidden=!m;
+  if(!m)return;
+  const codigo=m[1];
+  $("titulo").textContent="Você recebeu um convite";$("sub").textContent="Para usar a lista de compras da família no Rapa Panela.";
+  $("codigo").textContent=codigo.slice(0,5)+"-"+codigo.slice(5);$("sem").hidden=!m[2];$("abre").hidden=!!m[2];$("t-baixar").textContent="Ainda não tem o app?";
+  $("apk").classList.toggle("claro",!m[2]);
+  $("abrir").href="intent://familia/"+codigo+"#Intent;scheme=rapapanela;package=com.rapapanela.teste;S.browser_fallback_url="+encodeURIComponent(aqui+"#"+codigo+".sem")+";end";
+}
+ver();addEventListener("hashchange",ver);
+if(!/Android/i.test(navigator.userAgent)){$("outro").hidden=false;$("baixar").hidden=true;$("abrir").hidden=true;$("abre").hidden=true;$("t-entrar").textContent="Código do convite";$("dica").textContent="No app, ele vai em Lista, Da família."}
+fetch("versao.txt",{cache:"no-store"}).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+  const v=k=>(new RegExp("^"+k+"=(.*)$","m").exec(t)||[])[1]||"";
+  if(!/^[a-z0-9][a-z0-9.-]*\.apk$/.test(v("arquivo")))return;
+  $("apk").href=v("arquivo");$("tamanho").textContent="Versão "+v("versao")+" de teste, "+Math.round(v("tamanho")/1048576)+" MB, grátis, para Android. Para maiores de 18 anos.";
+}).catch(()=>{});
+</script></body></html>
