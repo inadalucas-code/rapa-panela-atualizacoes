@@ -1,6 +1,6 @@
-codigo=20
-versao=1.9.1
-arquivo=rapa-panela-1.9.1.apk
-tamanho=30405220
-sha256=55f00d59d5a7f1023d6d053848d9ba868978ae4cdff0cce51d0b46c7829a8b2a
-novidades=Perfil mais simples, só para o Brasil; Aviso de que as suas receitas de família só você vê
+codigo=21
+versao=2.0
+arquivo=rapa-panela-2.0.apk
+tamanho=36655559
+sha256=e4423a531edd117d3411a5100445f6689e5952d0e4fd1345ea8af64c8c8e7176
+novidades=32 receitas novas, 8 de cada refeição; Bolo de laranja, frango à parmegiana, pizza de frigideira, banoffee e muito mais; Todas com fotos e voz em cada passo
