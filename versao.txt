@@ -1,6 +1,6 @@
-codigo=21
-versao=2.0
-arquivo=rapa-panela-2.0.apk
-tamanho=36655559
-sha256=e4423a531edd117d3411a5100445f6689e5952d0e4fd1345ea8af64c8c8e7176
-novidades=32 receitas novas, 8 de cada refeição; Bolo de laranja, frango à parmegiana, pizza de frigideira, banoffee e muito mais; Todas com fotos e voz em cada passo
+codigo=22
+versao=2.1
+arquivo=rapa-panela-2.1.apk
+tamanho=36655463
+sha256=64ffc018d4ea7483f9c9fea8b936e9c39cf97ed09c750fd313384a5e7554af6a
+novidades=Calorias e nutrientes em todas as receitas; Proteínas, carboidratos, gorduras e fibras por porção; Funciona sem internet e mostra de onde vem cada valor
