@@ -1,6 +1,6 @@
-codigo=19
-versao=1.9
-arquivo=rapa-panela-1.9.apk
-tamanho=30405399
-sha256=ec6a01d2a6e447726e99b13d29d31469903970148c427515d27411b6ef75b662
-novidades=Visual novo, com fotos grandes em todas as telas; Cardápio que abre no dia de hoje; Lista de compras com um produto por linha; Modo escuro com dourado
+codigo=20
+versao=1.9.1
+arquivo=rapa-panela-1.9.1.apk
+tamanho=30405220
+sha256=55f00d59d5a7f1023d6d053848d9ba868978ae4cdff0cce51d0b46c7829a8b2a
+novidades=Perfil mais simples, só para o Brasil; Aviso de que as suas receitas de família só você vê
