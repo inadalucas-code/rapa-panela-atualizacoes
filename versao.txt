@@ -1,6 +1,6 @@
-codigo=18
-versao=1.8
-arquivo=rapa-panela-1.8.apk
-tamanho=29905171
-sha256=48c72ef011bab3fd689db4f53779f477fb5ede64d5c9ba1240b02e5f68acd33f
-novidades=Convite da família com link que abre o app; Tela de atualização com a cara do Rapa Panela
+codigo=19
+versao=1.9
+arquivo=rapa-panela-1.9.apk
+tamanho=30405399
+sha256=ec6a01d2a6e447726e99b13d29d31469903970148c427515d27411b6ef75b662
+novidades=Visual novo, com fotos grandes em todas as telas; Cardápio que abre no dia de hoje; Lista de compras com um produto por linha; Modo escuro com dourado
