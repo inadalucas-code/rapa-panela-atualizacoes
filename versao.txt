@@ -1,6 +1,6 @@
-codigo=23
-versao=2.2
-arquivo=rapa-panela-2.2.apk
-tamanho=36655463
-sha256=d418e7b1b6f8424d2f2f801104b508ecd842c096733bec78d5babfd9019ef40f
-novidades=Lista de compras com uma quantidade só por produto; Buscar vegetariano agora mostra também as receitas veganas; Telas mais limpas na receita e no cardápio
+codigo=24
+versao=2.3
+arquivo=rapa-panela-2.3.apk
+tamanho=36659639
+sha256=6069a778692fb3e8d4b52e1f285e4583466fe54bdccc7d317e18f55f3c1ef210
+novidades=Calorias no topo da receita; Atalhos para ingredientes, preparo e nutrição; Cardápio da semana mais variado; Perfil mais simples
