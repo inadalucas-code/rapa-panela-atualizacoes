@@ -1,6 +1,6 @@
-codigo=26
-versao=2.5
-arquivo=rapa-panela-2.5.apk
-tamanho=36659639
-sha256=0de93195794a1dccbf8f32a9bf95f2fc6cfd818556e68170c88f6604dafb006b
-novidades=Carboidratos separados das fibras, como nos rótulos brasileiros; Calorias mais exatas em algumas receitas; Aviso sobre casca e osso na nutrição
+codigo=27
+versao=2.6
+arquivo=rapa-panela-2.6.apk
+tamanho=36664330
+sha256=11d2a93a8baf7af4fe822e7f3a1cb5bb36a73cf8b4b57aca7dfb99688425cfcc
+novidades=Sugira receitas que estão faltando no app; A criação de receitas saiu, e as que você já escreveu continuam guardadas
