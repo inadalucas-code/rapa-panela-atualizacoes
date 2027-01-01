@@ -1,6 +1,6 @@
-codigo=27
-versao=2.6
-arquivo=rapa-panela-2.6.apk
-tamanho=36664330
-sha256=11d2a93a8baf7af4fe822e7f3a1cb5bb36a73cf8b4b57aca7dfb99688425cfcc
-novidades=Sugira receitas que estão faltando no app; A criação de receitas saiu, e as que você já escreveu continuam guardadas
+codigo=28
+versao=2.7
+arquivo=rapa-panela-2.7.apk
+tamanho=36668523
+sha256=dff338994766b6953e83dd454ee9909e73a8e03df7409dab21be75635b8d0006
+novidades=Marque no Perfil se você tem forno, liquidificador e panela de pressão; Escolhe para mim: sorteia uma receita no tempo que você tem; Aprender o básico: arroz, feijão, ovo e macarrão
